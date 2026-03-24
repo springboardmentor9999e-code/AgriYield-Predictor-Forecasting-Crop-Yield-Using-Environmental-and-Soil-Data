@@ -118,6 +118,13 @@ Predicted Crop Yield (Low / Medium / High)
 
 • Reason: Handles large datasets and gives good accuracy
 
+## 🖼️ Screenshots
+
+### 🔹 Input UI
+![Input UI](input.jpeg)
+
+### 🔹 Output Prediction
+![Output](output.jpg)
 
 ⚠️ Challenges Faced
 
