@@ -13,6 +13,8 @@ The AgriYield Predictor is a machine learning-based project developed to predict
 • To build a simple and user-friendly interface
 
 
+## 🔄 Project Workflow
+![Workflow](workflow.png)
 
 🗓️ Complete 8-Week Internship Process
 
